@@ -1,5 +1,5 @@
 /* ============================================================
-   POKÉDEX — style.css
+   POKÉDEX PRO — style.css  v4
    ============================================================ */
 
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rajdhani:wght@400;600;700&display=swap');
@@ -427,7 +427,7 @@ body::before {
 }
 
 /* ── Recherche ─────────────────────────────────────────────── */
-.search-row { display:flex; gap:7px; }
+.search-row { display:flex; gap:7px; padding-bottom:4px; } /* place pour l'ombre 3D des boutons */
 
 #q {
   flex           : 1;
@@ -459,6 +459,7 @@ body::before {
 /* ── Boutons ───────────────────────────────────────────────── */
 .btn {
   position                   : relative;
+  display                    : flex;          /* la face remplit toute la hauteur du bouton */
   border                     : none;
   cursor                     : pointer;
   font-family                : var(--font-pixel);
@@ -475,6 +476,7 @@ body::before {
 
 .btn__face {
   display         : flex;
+  flex            : 1;
   align-items     : center;
   justify-content : center;
   padding         : clamp(11px,1.4vw,15px) clamp(14px,1.8vw,20px);
@@ -493,6 +495,7 @@ body::before {
 .btn--rand                 { background:#1a0f00; box-shadow:0 4px 0 #0a0600; }
 .btn--rand .btn__face      { background:linear-gradient(180deg,#ffd54f,#e65100); color:#1a0800; }
 .btn--rand:active          { box-shadow:0 1px 0 #0a0600; }
+.btn--rand .btn__face      { font-size:clamp(13px,1.5vw,17px); }
 
 /* ── Tabs ──────────────────────────────────────────────────── */
 /* Défilables horizontalement : plus de texte tronqué quand il y a beaucoup d'onglets */

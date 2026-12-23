@@ -810,3 +810,22 @@ body::before {
 @media (min-width:1500px) and (min-height:800px)  { .pokedex { zoom:1.2; } }
 @media (min-width:2200px) and (min-height:1200px) { .pokedex { zoom:1.7; } }
 @media (min-width:3200px) and (min-height:1700px) { .pokedex { zoom:2.4; } }
+
+/* ── Évolution à l'horizontale ─────────────────────────────── */
+.evo-chain { flex-wrap:nowrap; flex-shrink:0; overflow-x:auto; padding:4px 2px 8px; }
+.evo-node, .evo-link { display:flex; flex-direction:row; align-items:center; gap:8px; flex-shrink:0; }
+.evo-branch { display:flex; flex-direction:column; gap:10px; }   /* évolutions multiples (Évoli) */
+.evo-step { display:flex; flex-direction:column; align-items:center; gap:4px; max-width:100px; text-align:center; }
+.evo-arrow { padding-bottom:0; }
+.evo-cond { font-size:var(--fu-sm); line-height:1.2; color:var(--text); }
+
+/* ── Lisibilité des couleurs ───────────────────────────────── */
+:root { --text-dim:rgba(255,255,255,.9); --text-faint:rgba(255,255,255,.8); }
+/* Types : fond assombri, même les clairs (Vol, Glace, Électrik) */
+.type-badge { box-shadow:inset 0 0 0 100px rgba(0,0,0,.45); text-shadow:0 1px 2px #000; }
+.matchup-tile { box-shadow:inset 0 0 0 100px rgba(0,0,0,.4); }
+/* Couverture : la couleur du type reste en bordure, texte en blanc */
+.coverage-tile { background:rgba(0,0,0,.6) !important; border-width:2px; }
+.coverage-eff, .coverage-type { color:#fff !important; }
+.tier-box, .set-card, .badge, .info-tile, .ability-item { background:rgba(0,0,0,.6); }
+.stat-bar { background:rgba(0,0,0,.6); }

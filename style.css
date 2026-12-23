@@ -804,3 +804,9 @@ body::before {
 @media (max-width:360px) {
   .info-grid { grid-template-columns:1fr; }
 }
+
+
+/* ── Grands écrans : tout le Pokédex grandit d’un bloc ─────── */
+@media (min-width:1500px) and (min-height:800px)  { .pokedex { zoom:1.2; } }
+@media (min-width:2200px) and (min-height:1200px) { .pokedex { zoom:1.7; } }
+@media (min-width:3200px) and (min-height:1700px) { .pokedex { zoom:2.4; } }
